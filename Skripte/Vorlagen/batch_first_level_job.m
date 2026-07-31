@@ -1,0 +1,894 @@
+%-----------------------------------------------------------------------
+% Job saved on 28-May-2026 18:13:29 by cfg_util (rev $Rev: 8183 $)
+% spm SPM - SPM25 (25.01.02)
+% cfg_basicio BasicIO - Unknown
+%-----------------------------------------------------------------------
+matlabbatch{1}.spm.stats.fmri_spec.dir = {'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\derivatives\first_level\sub-01'};
+matlabbatch{1}.spm.stats.fmri_spec.timing.units = 'secs';
+matlabbatch{1}.spm.stats.fmri_spec.timing.RT = 2;
+matlabbatch{1}.spm.stats.fmri_spec.timing.fmri_t = 33;
+matlabbatch{1}.spm.stats.fmri_spec.timing.fmri_t0 = 17;
+%%
+matlabbatch{1}.spm.stats.fmri_spec.sess(1).scans = {
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,1'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,2'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,3'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,4'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,5'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,6'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,7'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,8'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,9'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,10'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,11'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,12'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,13'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,14'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,15'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,16'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,17'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,18'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,19'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,20'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,21'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,22'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,23'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,24'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,25'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,26'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,27'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,28'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,29'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,30'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,31'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,32'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,33'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,34'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,35'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,36'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,37'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,38'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,39'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,40'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,41'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,42'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,43'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,44'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,45'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,46'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,47'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,48'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,49'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,50'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,51'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,52'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,53'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,54'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,55'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,56'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,57'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,58'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,59'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,60'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,61'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,62'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,63'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,64'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,65'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,66'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,67'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,68'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,69'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,70'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,71'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,72'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,73'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,74'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,75'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,76'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,77'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,78'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,79'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,80'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,81'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,82'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,83'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,84'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,85'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,86'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,87'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,88'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,89'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,90'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,91'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,92'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,93'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,94'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,95'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,96'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,97'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,98'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,99'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,100'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,101'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,102'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,103'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,104'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,105'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,106'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,107'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,108'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,109'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,110'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,111'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,112'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,113'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,114'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,115'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,116'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,117'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,118'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,119'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,120'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,121'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,122'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,123'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,124'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,125'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,126'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,127'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,128'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,129'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,130'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,131'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,132'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,133'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,134'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,135'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,136'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,137'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,138'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,139'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,140'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,141'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,142'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,143'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,144'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,145'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,146'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,147'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,148'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,149'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,150'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,151'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,152'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,153'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,154'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,155'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,156'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,157'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,158'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,159'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,160'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,161'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,162'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,163'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,164'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,165'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,166'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,167'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,168'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,169'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,170'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,171'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,172'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,173'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,174'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,175'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,176'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,177'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,178'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,179'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,180'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,181'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,182'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,183'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,184'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,185'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,186'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,187'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,188'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,189'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,190'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,191'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,192'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,193'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,194'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,195'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,196'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,197'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,198'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,199'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,200'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,201'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,202'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,203'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,204'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,205'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,206'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,207'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-01_bold.nii,208'
+                                                    };
+%%
+matlabbatch{1}.spm.stats.fmri_spec.sess(1).cond(1).name = 'FAMOUS';
+%%
+matlabbatch{1}.spm.stats.fmri_spec.sess(1).cond(1).onset = [0
+                                                            3.273
+                                                            51.898
+                                                            61.587
+                                                            64.677
+                                                            73.881
+                                                            83.469
+                                                            86.676
+                                                            93.19
+                                                            96.448
+                                                            102.695
+                                                            105.869
+                                                            132.144
+                                                            141.849
+                                                            144.906
+                                                            147.946
+                                                            154.393
+                                                            157.701
+                                                            167.306
+                                                            170.312
+                                                            173.519
+                                                            215.83
+                                                            241.187
+                                                            253.849
+                                                            260.163
+                                                            263.403
+                                                            273.025
+                                                            305.53
+                                                            337.134
+                                                            340.425
+                                                            392.508];
+%%
+%%
+matlabbatch{1}.spm.stats.fmri_spec.sess(1).cond(1).duration = [0.908
+                                                               0.962
+                                                               0.974
+                                                               0.862
+                                                               0.869
+                                                               0.983
+                                                               0.94
+                                                               0.813
+                                                               0.997
+                                                               0.869
+                                                               0.933
+                                                               0.818
+                                                               0.98
+                                                               0.868
+                                                               0.832
+                                                               0.897
+                                                               0.978
+                                                               0.984
+                                                               0.83
+                                                               0.992
+                                                               0.942
+                                                               0.863
+                                                               0.922
+                                                               0.921
+                                                               0.969
+                                                               0.892
+                                                               0.896
+                                                               0.88
+                                                               0.967
+                                                               0.946
+                                                               0.957];
+%%
+matlabbatch{1}.spm.stats.fmri_spec.sess(1).cond(1).tmod = 0;
+matlabbatch{1}.spm.stats.fmri_spec.sess(1).cond(1).pmod = struct('name', {}, 'param', {}, 'poly', {});
+matlabbatch{1}.spm.stats.fmri_spec.sess(1).cond(1).orth = 1;
+matlabbatch{1}.spm.stats.fmri_spec.sess(1).cond(2).name = 'UNFAMILIAR';
+%%
+matlabbatch{1}.spm.stats.fmri_spec.sess(1).cond(2).onset = [6.647
+                                                            9.838
+                                                            12.978
+                                                            16.219
+                                                            19.443
+                                                            22.55
+                                                            58.313
+                                                            89.833
+                                                            151.186
+                                                            161.008
+                                                            164.265
+                                                            189.422
+                                                            225.452
+                                                            228.559
+                                                            231.733
+                                                            234.89
+                                                            302.373
+                                                            321.165
+                                                            324.423
+                                                            327.479
+                                                            330.77
+                                                            334.011
+                                                            343.632
+                                                            346.839
+                                                            373.298
+                                                            376.455
+                                                            379.646
+                                                            382.786
+                                                            385.993
+                                                            389.3];
+%%
+%%
+matlabbatch{1}.spm.stats.fmri_spec.sess(1).cond(2).duration = [0.825
+                                                               0.968
+                                                               0.904
+                                                               0.859
+                                                               0.804
+                                                               0.879
+                                                               0.985
+                                                               0.994
+                                                               0.971
+                                                               0.9
+                                                               0.828
+                                                               0.858
+                                                               0.912
+                                                               0.952
+                                                               0.891
+                                                               0.947
+                                                               0.866
+                                                               0.957
+                                                               0.826
+                                                               0.998
+                                                               0.981
+                                                               0.92
+                                                               0.87
+                                                               0.99
+                                                               0.816
+                                                               0.837
+                                                               0.825
+                                                               0.995
+                                                               0.976
+                                                               0.906];
+%%
+matlabbatch{1}.spm.stats.fmri_spec.sess(1).cond(2).tmod = 0;
+matlabbatch{1}.spm.stats.fmri_spec.sess(1).cond(2).pmod = struct('name', {}, 'param', {}, 'poly', {});
+matlabbatch{1}.spm.stats.fmri_spec.sess(1).cond(2).orth = 1;
+matlabbatch{1}.spm.stats.fmri_spec.sess(1).cond(3).name = 'SCRAMBLED';
+%%
+matlabbatch{1}.spm.stats.fmri_spec.sess(1).cond(3).onset = [25.606
+                                                            28.697
+                                                            55.173
+                                                            67.75
+                                                            70.774
+                                                            77.105
+                                                            80.445
+                                                            99.655
+                                                            108.942
+                                                            135.351
+                                                            138.541
+                                                            176.777
+                                                            179.984
+                                                            183.058
+                                                            186.365
+                                                            212.623
+                                                            218.937
+                                                            222.178
+                                                            238.164
+                                                            244.478
+                                                            247.668
+                                                            250.825
+                                                            257.072
+                                                            266.627
+                                                            269.901
+                                                            296.109
+                                                            299.233
+                                                            308.588
+                                                            311.594
+                                                            314.784
+                                                            318.008
+                                                            350.146];
+%%
+%%
+matlabbatch{1}.spm.stats.fmri_spec.sess(1).cond(3).duration = [0.866
+                                                               0.884
+                                                               0.925
+                                                               0.804
+                                                               0.873
+                                                               0.998
+                                                               0.833
+                                                               0.821
+                                                               0.925
+                                                               0.833
+                                                               0.999
+                                                               0.874
+                                                               0.845
+                                                               0.981
+                                                               0.88
+                                                               0.873
+                                                               0.984
+                                                               0.873
+                                                               0.824
+                                                               0.941
+                                                               0.857
+                                                               0.813
+                                                               0.903
+                                                               0.95
+                                                               0.935
+                                                               0.895
+                                                               0.908
+                                                               0.821
+                                                               0.873
+                                                               0.967
+                                                               0.913
+                                                               0.937];
+%%
+matlabbatch{1}.spm.stats.fmri_spec.sess(1).cond(3).tmod = 0;
+matlabbatch{1}.spm.stats.fmri_spec.sess(1).cond(3).pmod = struct('name', {}, 'param', {}, 'poly', {});
+matlabbatch{1}.spm.stats.fmri_spec.sess(1).cond(3).orth = 1;
+matlabbatch{1}.spm.stats.fmri_spec.sess(1).multi = {''};
+matlabbatch{1}.spm.stats.fmri_spec.sess(1).regress = struct('name', {}, 'val', {});
+matlabbatch{1}.spm.stats.fmri_spec.sess(1).multi_reg = {'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\rp_sub-01_ses-mri_task-facerecognition_run-01_bold.txt'};
+matlabbatch{1}.spm.stats.fmri_spec.sess(1).hpf = 128;
+%%
+matlabbatch{1}.spm.stats.fmri_spec.sess(2).scans = {
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,1'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,2'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,3'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,4'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,5'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,6'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,7'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,8'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,9'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,10'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,11'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,12'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,13'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,14'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,15'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,16'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,17'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,18'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,19'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,20'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,21'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,22'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,23'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,24'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,25'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,26'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,27'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,28'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,29'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,30'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,31'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,32'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,33'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,34'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,35'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,36'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,37'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,38'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,39'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,40'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,41'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,42'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,43'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,44'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,45'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,46'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,47'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,48'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,49'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,50'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,51'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,52'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,53'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,54'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,55'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,56'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,57'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,58'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,59'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,60'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,61'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,62'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,63'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,64'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,65'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,66'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,67'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,68'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,69'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,70'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,71'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,72'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,73'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,74'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,75'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,76'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,77'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,78'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,79'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,80'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,81'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,82'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,83'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,84'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,85'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,86'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,87'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,88'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,89'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,90'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,91'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,92'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,93'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,94'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,95'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,96'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,97'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,98'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,99'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,100'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,101'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,102'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,103'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,104'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,105'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,106'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,107'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,108'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,109'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,110'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,111'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,112'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,113'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,114'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,115'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,116'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,117'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,118'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,119'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,120'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,121'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,122'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,123'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,124'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,125'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,126'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,127'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,128'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,129'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,130'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,131'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,132'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,133'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,134'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,135'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,136'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,137'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,138'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,139'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,140'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,141'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,142'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,143'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,144'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,145'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,146'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,147'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,148'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,149'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,150'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,151'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,152'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,153'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,154'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,155'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,156'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,157'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,158'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,159'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,160'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,161'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,162'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,163'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,164'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,165'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,166'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,167'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,168'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,169'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,170'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,171'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,172'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,173'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,174'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,175'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,176'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,177'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,178'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,179'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,180'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,181'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,182'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,183'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,184'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,185'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,186'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,187'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,188'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,189'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,190'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,191'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,192'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,193'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,194'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,195'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,196'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,197'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,198'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,199'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,200'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,201'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,202'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,203'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,204'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,205'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,206'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,207'
+                                                    'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\swausub-01_ses-mri_task-facerecognition_run-02_bold.nii,208'
+                                                    };
+%%
+matlabbatch{1}.spm.stats.fmri_spec.sess(2).cond(1).name = 'FAMOUS';
+%%
+matlabbatch{1}.spm.stats.fmri_spec.sess(2).cond(1).onset = [15.586
+                                                            24.906
+                                                            48.024
+                                                            63.943
+                                                            73.33
+                                                            76.521
+                                                            79.578
+                                                            82.651
+                                                            85.674
+                                                            98.553
+                                                            128.036
+                                                            131.059
+                                                            149.918
+                                                            162.696
+                                                            172.217
+                                                            175.458
+                                                            221.377
+                                                            227.457
+                                                            230.564
+                                                            233.788
+                                                            240.035
+                                                            243.192
+                                                            255.737
+                                                            258.877
+                                                            298.115
+                                                            301.171
+                                                            304.429
+                                                            307.536
+                                                            310.542
+                                                            313.716
+                                                            377.976];
+%%
+%%
+matlabbatch{1}.spm.stats.fmri_spec.sess(2).cond(1).duration = [0.969
+                                                               0.826
+                                                               0.893
+                                                               0.875
+                                                               0.849
+                                                               0.818
+                                                               0.874
+                                                               0.832
+                                                               0.992
+                                                               0.813
+                                                               0.818
+                                                               0.995
+                                                               0.914
+                                                               0.85
+                                                               0.896
+                                                               0.992
+                                                               0.802
+                                                               0.885
+                                                               0.979
+                                                               0.818
+                                                               0.947
+                                                               0.922
+                                                               0.922
+                                                               0.998
+                                                               0.84
+                                                               0.905
+                                                               0.854
+                                                               0.832
+                                                               0.989
+                                                               0.82
+                                                               0.85];
+%%
+matlabbatch{1}.spm.stats.fmri_spec.sess(2).cond(1).tmod = 0;
+matlabbatch{1}.spm.stats.fmri_spec.sess(2).cond(1).pmod = struct('name', {}, 'param', {}, 'poly', {});
+matlabbatch{1}.spm.stats.fmri_spec.sess(2).cond(1).orth = 1;
+matlabbatch{1}.spm.stats.fmri_spec.sess(2).cond(2).name = 'UNFAMILIAR';
+%%
+matlabbatch{1}.spm.stats.fmri_spec.sess(2).cond(2).onset = [0
+                                                            3.04
+                                                            6.214
+                                                            9.321
+                                                            12.394
+                                                            18.725
+                                                            21.866
+                                                            51.164
+                                                            54.221
+                                                            95.363
+                                                            134.266
+                                                            137.44
+                                                            153.141
+                                                            156.365
+                                                            159.506
+                                                            165.854
+                                                            168.943
+                                                            182.089
+                                                            191.711
+                                                            236.878
+                                                            316.79
+                                                            320.03
+                                                            326.411
+                                                            329.501
+                                                            335.732
+                                                            338.889
+                                                            345.136
+                                                            348.326
+                                                            371.528
+                                                            374.769];
+%%
+%%
+matlabbatch{1}.spm.stats.fmri_spec.sess(2).cond(2).duration = [0.839
+                                                               0.812
+                                                               0.883
+                                                               0.866
+                                                               0.929
+                                                               0.919
+                                                               0.803
+                                                               0.868
+                                                               0.93
+                                                               0.913
+                                                               0.902
+                                                               0.831
+                                                               0.858
+                                                               0.81
+                                                               0.84
+                                                               0.841
+                                                               0.964
+                                                               0.984
+                                                               0.949
+                                                               0.918
+                                                               0.953
+                                                               0.998
+                                                               0.88
+                                                               0.88
+                                                               0.813
+                                                               0.809
+                                                               0.95
+                                                               0.843
+                                                               0.959
+                                                               0.928];
+%%
+matlabbatch{1}.spm.stats.fmri_spec.sess(2).cond(2).tmod = 0;
+matlabbatch{1}.spm.stats.fmri_spec.sess(2).cond(2).pmod = struct('name', {}, 'param', {}, 'poly', {});
+matlabbatch{1}.spm.stats.fmri_spec.sess(2).cond(2).orth = 1;
+matlabbatch{1}.spm.stats.fmri_spec.sess(2).cond(3).name = 'SCRAMBLED';
+%%
+matlabbatch{1}.spm.stats.fmri_spec.sess(2).cond(3).onset = [57.411
+                                                            60.635
+                                                            67.016
+                                                            70.29
+                                                            88.865
+                                                            92.189
+                                                            101.56
+                                                            104.817
+                                                            140.463
+                                                            143.637
+                                                            146.694
+                                                            178.799
+                                                            185.263
+                                                            188.537
+                                                            215.013
+                                                            218.221
+                                                            224.35
+                                                            246.332
+                                                            249.406
+                                                            252.647
+                                                            262.101
+                                                            265.191
+                                                            268.332
+                                                            291.65
+                                                            294.974
+                                                            323.337
+                                                            332.625
+                                                            341.996
+                                                            380.999
+                                                            384.14
+                                                            387.397];
+%%
+%%
+matlabbatch{1}.spm.stats.fmri_spec.sess(2).cond(3).duration = [0.938
+                                                               0.967
+                                                               0.978
+                                                               0.853
+                                                               0.967
+                                                               0.829
+                                                               0.987
+                                                               0.971
+                                                               0.839
+                                                               0.855
+                                                               0.945
+                                                               0.973
+                                                               0.905
+                                                               0.838
+                                                               0.989
+                                                               0.968
+                                                               0.863
+                                                               0.818
+                                                               0.956
+                                                               0.805
+                                                               0.88
+                                                               0.886
+                                                               0.946
+                                                               0.982
+                                                               0.807
+                                                               0.841
+                                                               0.876
+                                                               0.807
+                                                               0.825
+                                                               0.995
+                                                               0.822];
+%%
+matlabbatch{1}.spm.stats.fmri_spec.sess(2).cond(3).tmod = 0;
+matlabbatch{1}.spm.stats.fmri_spec.sess(2).cond(3).pmod = struct('name', {}, 'param', {}, 'poly', {});
+matlabbatch{1}.spm.stats.fmri_spec.sess(2).cond(3).orth = 1;
+matlabbatch{1}.spm.stats.fmri_spec.sess(2).multi = {''};
+matlabbatch{1}.spm.stats.fmri_spec.sess(2).regress = struct('name', {}, 'val', {});
+matlabbatch{1}.spm.stats.fmri_spec.sess(2).multi_reg = {'F:\Dropbox\Public\fMRI_Datasets\ds000117_sub-01_preprocessed\data\sub-01\func\rp_sub-01_ses-mri_task-facerecognition_run-02_bold.txt'};
+matlabbatch{1}.spm.stats.fmri_spec.sess(2).hpf = 128;
+matlabbatch{1}.spm.stats.fmri_spec.fact = struct('name', {}, 'levels', {});
+matlabbatch{1}.spm.stats.fmri_spec.bases.hrf.derivs = [0 0];
+matlabbatch{1}.spm.stats.fmri_spec.volt = 1;
+matlabbatch{1}.spm.stats.fmri_spec.global = 'None';
+matlabbatch{1}.spm.stats.fmri_spec.mthresh = 0.8;
+matlabbatch{1}.spm.stats.fmri_spec.mask = {''};
+matlabbatch{1}.spm.stats.fmri_spec.cvi = 'AR(1)';
+matlabbatch{2}.spm.stats.fmri_est.spmmat(1) = cfg_dep('fMRI model specification: SPM.mat File', substruct('.','val', '{}',{1}, '.','val', '{}',{1}, '.','val', '{}',{1}), substruct('.','spmmat'));
+matlabbatch{2}.spm.stats.fmri_est.write_residuals = 0;
+matlabbatch{2}.spm.stats.fmri_est.method.Classical = 1;
+matlabbatch{3}.spm.stats.con.spmmat(1) = cfg_dep('Model estimation: SPM.mat File', substruct('.','val', '{}',{2}, '.','val', '{}',{1}, '.','val', '{}',{1}), substruct('.','spmmat'));
+matlabbatch{3}.spm.stats.con.consess{1}.tcon.name = 'Real > Scrambled Faces';
+matlabbatch{3}.spm.stats.con.consess{1}.tcon.weights = [0.5 0.5 -1];
+matlabbatch{3}.spm.stats.con.consess{1}.tcon.sessrep = 'repl';
+matlabbatch{3}.spm.stats.con.consess{2}.tcon.name = 'Famous > Unfamiliar';
+matlabbatch{3}.spm.stats.con.consess{2}.tcon.weights = [1 -1 0];
+matlabbatch{3}.spm.stats.con.consess{2}.tcon.sessrep = 'repl';
+matlabbatch{3}.spm.stats.con.consess{3}.tcon.name = 'Scrambled > Rest';
+matlabbatch{3}.spm.stats.con.consess{3}.tcon.weights = [0 0 1];
+matlabbatch{3}.spm.stats.con.consess{3}.tcon.sessrep = 'repl';
+matlabbatch{3}.spm.stats.con.consess{4}.tcon.name = 'Real Faces > Rest';
+matlabbatch{3}.spm.stats.con.consess{4}.tcon.weights = [0.5 0.5 0];
+matlabbatch{3}.spm.stats.con.consess{4}.tcon.sessrep = 'repl';
+matlabbatch{3}.spm.stats.con.delete = 1;
+matlabbatch{4}.spm.stats.results.spmmat(1) = cfg_dep('Contrast Manager: SPM.mat File', substruct('.','val', '{}',{3}, '.','val', '{}',{1}, '.','val', '{}',{1}), substruct('.','spmmat'));
+matlabbatch{4}.spm.stats.results.conspec.titlestr = '';
+matlabbatch{4}.spm.stats.results.conspec.contrasts = Inf;
+matlabbatch{4}.spm.stats.results.conspec.threshdesc = 'none';
+matlabbatch{4}.spm.stats.results.conspec.thresh = 0.001;
+matlabbatch{4}.spm.stats.results.conspec.extent = 10;
+matlabbatch{4}.spm.stats.results.conspec.conjunction = 1;
+matlabbatch{4}.spm.stats.results.conspec.mask.none = 1;
+matlabbatch{4}.spm.stats.results.units = 1;
+matlabbatch{4}.spm.stats.results.export = cell(1, 0);
