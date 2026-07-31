@@ -1,11 +1,18 @@
 function  preprocessing
 %% set up paths
-datadir='/Users/cansunazeger/Desktop/Abschlussarbeit/Daten';
+switch computer
+    case 'GLNXA64'
+         datadir='/data/pt_02262/data/temp/krohn_Abschluss/Abschlussprojekt/Daten';
+        spm_path='/data/u_krohn_software/my_projects/MATLAB/Toolbox/spm12/';
+    case 'MACI64'
+        datadir='/Users/cansunazeger/Desktop/Abschlussarbeit/Daten';
+        spm_path='/Users/cansunazeger/Documents/MATLAB/spm12/';
+end
 demographics_raw=fullfile(datadir,'demographics_raw.xlsx');
 demographics_proc=fullfile(datadir,'demographics_proc.xlsx');
 demo_proc_mat=fullfile(datadir,'demographics_proc.mat');
 duplicatevars={'HormonePresent_Baseline','HormonePresent_PreCPT','x0back_HormonePresent_PreStress','x0back_HormonePresent'};
-spm_path='/Users/cansunazeger/Documents/MATLAB/spm12/';
+
 addpath(genpath(spm_path))
 %% preallocate tabe
 if exist(demographics_proc,'file')==0
